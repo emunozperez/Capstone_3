@@ -69,6 +69,8 @@ Revenue and transaction totals are rounded for display, as shown in the Power BI
 
 Open the project's `.pbix` report in Power BI Desktop and use the available slicers to explore sales performance by year, quarter, and month.
 
+Video Link: https://drive.google.com/file/d/1Rt-YwEr6JfAURTgkmVSnydLBWkUIkUi6/view?usp=sharing
+
 ## Conclusion
 
 This capstone demonstrates data cleaning, data modeling, DAX calculations, interactive dashboard development, and the use of business intelligence to support data-driven sales decisions.
